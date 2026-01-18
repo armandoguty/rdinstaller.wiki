@@ -1,25 +1,17 @@
-# This script:
+## Upgrade Process
+The upgrade process involves downloading and running the upgrade script, which automates the upgrade of the RustDesk services.
 
-* Stops and disables the RustDesk services (hbbs and hbbr).
-* Deletes RustDesk binaries and associated directories.
-* Stops, disables, and removes the InfiniteRemote API server service.
-* Removes the nginx server and certbot for InfiniteRemote (depending on the package manager).
-* Cleans up firewall rules if they were added by the original script.
+Login as Root: Ensure you are logged in as the root user or a user with sufficient privileges to install software and modify system settings.
 
-## Uninstall Process
-The uninstall process involves downloading and running the uninstall script, which automates the uninstall of the RustDesk services.
-
-Login as Root: Ensure you are logged in as the root user or a user with sufficient privileges to remove software and modify system settings.
-
-### Download the Uninstall Script:
+### Download the Upgrade Script:
 
 ```
-wget https://raw.githubusercontent.com/infiniteremote/installer/refs/heads/main/uninstall.sh
+wget https://raw.githubusercontent.com/armandoguty/rdinstaller/main/update-rustdesk.sh
 ```
-### Run the Uninstall Script:
+### Run the Upgrade Script:
 
 ```
-chmod +x uninstall.sh
-./uninstall.sh
+chmod +x update-rustdesk.sh
+./update-rustdesk.sh
 ```
 Follow the on-screen instructions to complete the Upgrade.
