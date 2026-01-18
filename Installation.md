@@ -20,7 +20,7 @@ su - infinite
 ### Download the Installation Script:
 
 ```
-wget https://raw.githubusercontent.com/infiniteremote/installer/main/install.sh
+wget https://raw.githubusercontent.com/armandoguty/rdinstaller/main/install.sh
 ```
 ### Run the Installation Script:
 
@@ -29,14 +29,3 @@ chmod +x install.sh
 ./install.sh
 ```
 Follow the on-screen instructions to complete the installation. The script will guide you through the configuration process, including setting up required software, firewalls, and system services.
-
-### Post-Installation Tasks
-After installation, there are several housekeeping tasks you should perform to ensure the smooth operation of your InfiniteRemote service.
-
-Backups: Regularly back up your configuration and data. Pay special attention to any encryption keys or sensitive information managed by the service.
-Email Configuration: If your service sends outbound emails (for notifications, alerts, etc.), configure the SMTP settings to ensure reliable email delivery.
-Access Control: Review and tighten access controls as necessary. Limit administrative access to trusted users and IPs.
-Using the InfiniteRemote Service
-Once installed, you can access the InfiniteRemote management interface through your web browser by navigating to your FQDN, e.g., https://InfiniteRemote.example.com and using your username and password setup with the script.
-
-Here, you can download installers, view status reports, view connected agents and configure service settings.
