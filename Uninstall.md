@@ -14,7 +14,7 @@ Login as Root: Ensure you are logged in as the root user or a user with sufficie
 ### Download the Uninstall Script:
 
 ```
-wget https://raw.githubusercontent.com/infiniteremote/installer/refs/heads/main/uninstall.sh
+wget https://raw.githubusercontent.com/armandoguty/rdinstaller/main/uninstall.sh
 ```
 ### Run the Uninstall Script:
 
