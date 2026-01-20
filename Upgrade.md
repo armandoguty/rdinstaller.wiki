@@ -1,8 +1,3 @@
-## Upgrade Process
-The upgrade process involves downloading and running the upgrade script, which automates the upgrade of the RustDesk services.
-
-Login as Root: Ensure you are logged in as the root user or a user with sufficient privileges to install software and modify system settings.
-
 ### Download the Upgrade Script:
 
 ```
