@@ -9,14 +9,6 @@ The installation process involves downloading and running the installation scrip
 
 Login as Root: Ensure you are logged in as the root user or a user with sufficient privileges to install software and modify system settings.
 
-### Create User
-
-```
-useradd -m -G sudo -s /bin/bash infinite
-passwd infinite
-su - infinite
-```
-
 ### Download the Installation Script:
 
 ```
@@ -25,7 +17,7 @@ wget https://raw.githubusercontent.com/armandoguty/rdinstaller/main/install.sh
 ### Run the Installation Script:
 
 ```
-chmod +x install.sh
-./install.sh
+sudo chmod +x install.sh
+sudo ./install.sh
 ```
 Follow the on-screen instructions to complete the installation. The script will guide you through the configuration process, including setting up required software, firewalls, and system services.
