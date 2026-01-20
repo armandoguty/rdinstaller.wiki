@@ -18,11 +18,8 @@ Follow the on-screen instructions to complete the Upgrade.
 
 ### Update the API Server
 ```
-(Backup your API Folder)
 sudo cp -r /opt/rustdesk-api-server /opt/rustdesk-api-server-BK
-(move to your API folder and Git Pull)
 cd /opt/rustdesk-api-server
 sudo git pull https://github.com/armandoguty/rustdesk-api-server.git
-
-Restart your server
 ```
+Restart your server
