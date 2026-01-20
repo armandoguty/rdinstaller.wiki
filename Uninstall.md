@@ -19,7 +19,7 @@ wget https://raw.githubusercontent.com/armandoguty/rdinstaller/main/uninstall.sh
 ### Run the Uninstall Script:
 
 ```
-chmod +x uninstall.sh
-./uninstall.sh
+sudo chmod +x uninstall.sh
+sudo ./uninstall.sh
 ```
 Follow the on-screen instructions to complete the Upgrade.
