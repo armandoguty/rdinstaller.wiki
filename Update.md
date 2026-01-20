@@ -6,8 +6,8 @@ wget https://raw.githubusercontent.com/armandoguty/rdinstaller/main/update.sh
 ### Run the Upgrade Script:
 
 ```
-sudo chmod +x update-rustdesk.sh
-sudo ./update-rustdesk.sh
+sudo chmod +x update.sh
+sudo ./update.sh
 ```
 Follow the on-screen instructions to complete the Upgrade.
 
