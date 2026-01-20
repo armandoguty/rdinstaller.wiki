@@ -1,7 +1,7 @@
 ### Download the Upgrade Script:
 
 ```
-wget https://raw.githubusercontent.com/armandoguty/rdinstaller/main/update-rustdesk.sh
+wget https://raw.githubusercontent.com/armandoguty/rdinstaller/main/update.sh
 ```
 ### Run the Upgrade Script:
 
